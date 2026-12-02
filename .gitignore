@@ -1,14 +1,18 @@
-# Ignore the douban data directory
-# This prevents data files under historydemo/douban/data/ from being tracked by git.
-# Python
+# Python 缓存与编译产物
 __pycache__/
-*.pyc
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
 
-# Virtual env
+# 虚拟环境与 IDE 配置
 .venv/
-
-# Data files
-historydemo/douban/data/
-
-# VSCode
 .vscode/
+.DS_Store
+
+# 数据集与训练产物（避免大文件与模型权重污染 Git 历史）
+data/
+outputs/
+*.pth
+*.pt
+*.ckpt
+archive/python_basics/douban/data/
